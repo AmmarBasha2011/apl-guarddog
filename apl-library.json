@@ -1,20 +1,20 @@
 {
-  "name": "guarddog",
-  "package": "guarddog",
-  "version": "1.0.0",
-  "title": "مكتبة guarddog — مكتبة guarddog للغة APL للغة APL",
-  "description": "مكتبة guarddog للغة APL. كلمات عربية للغة APL تلف حزمة guarddog.",
-  "entry": "guarddog_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "guarddog"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "guarddog"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-guarddog"
+ "name": "guarddog",
+ "package": "guarddog",
+ "version": "1.0.0",
+ "title": "مكتبة guarddog للغة APL",
+ "description": "مكتبة guarddog للغة APL. كلمات عربية للغة APL تلف حزمة guarddog.",
+ "entry": "guarddog_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "guarddog"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "guarddog"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-guarddog"
 }
